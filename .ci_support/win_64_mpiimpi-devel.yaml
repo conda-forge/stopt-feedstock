@@ -13,7 +13,9 @@ coin_or_osi:
 coin_or_utils:
 - '2.11'
 cxx_compiler:
-- vs2022
+- vs
+cxx_compiler_version:
+- '2022'
 libboost_devel:
 - '1.90'
 mpi:
